@@ -28,4 +28,5 @@ Arduino IDE needs to be installed, flashing via USB cable
 
 
 /hardware
+
 EAGLE files for PCB design of the connection PCB
