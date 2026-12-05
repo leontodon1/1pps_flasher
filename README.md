@@ -5,6 +5,7 @@ download via Windows PowerShell:
 Invoke-WebRequest -Uri https://github.com/leontodon1/1pps_flasher/archive/refs/heads/main.zip -OutFile 1pps_flasher.zip
 
 CONTENT:
+
 /docs
   manual, evaluation description files and detailed DIY instruction (pdf and md) in english and german language
   MacroDroid_DE/EN.pdf    - instructions for using the MacroDroid App to automate the Seestar S50 
